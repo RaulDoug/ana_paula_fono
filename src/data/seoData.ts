@@ -26,7 +26,7 @@ export const ROUTE_SEO = {
     path: '/',
     title: 'Ana Paula Azevedo Ferreira Fonoaudióloga | Bom Despacho - MG',
     description: 'Ana Paula Azevedo Ferreira Fonoaudióloga (CRFa 6-3588) no Centro de Bom Despacho - MG. Aparelhos auditivos, fonoaudiologia infantil, disfagia e home care. (37) 99943-9900.',
-    preloadImage: '/images/foto_ana_paula.webp',
+    preloadImage: '/images/foto_ana_paula_nova.jpeg',
     jsonLd: graph(...base, faqSchema(FAQ_ITEMS.slice(0, 5))),
   },
   servicos: {
